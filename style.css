@@ -1,0 +1,43 @@
+.left {
+    float: left;
+}
+
+.right {
+    float: right;
+}
+
+.top {
+    overflow: hidden;
+    background-color: blue;
+    padding: 50px;
+}
+
+img {
+    border-radius: 50%;
+    height: 200px;
+    width: 150px;
+}
+
+.intro {
+    color: blue;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.sec2 {
+    overflow: hidden;
+    padding: 30px;
+}
+
+.sec2left {
+    float: left;
+    width: 70%;
+    border-right: 2px solid black;
+}
+
+.sec2right {
+    float: right;
+    width: 29%;
+}
